@@ -25,6 +25,8 @@ position: relative;
     justify-content: center;
     position: static;
     top: 10px;
+    color: navy;
+    text-align: center;
 }
 
 .box-box2
@@ -38,6 +40,8 @@ position: relative;
     position: absolute;
     top: 900px;
     left: 10px;
+    color: azure;
+    text-align: center;
 }
 
 
@@ -50,8 +54,10 @@ position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-position: fixed;
-top: 10px;}
+    position: fixed;
+    top: 10px;     
+    text-align: center;
+}
 
 .box-box4
 {width: 100px;  
@@ -62,6 +68,7 @@ top: 10px;}
     justify-content: center;
     position: relative;
     top : 40px;
+    text-align: center;
 }
 
 .box-box5
@@ -73,6 +80,7 @@ top: 10px;}
     justify-content: center;
     position: sticky;
    top: 150px;
- 
+   color: turquoise;
+   text-align: center;
 }
 
